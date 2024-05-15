@@ -2,7 +2,7 @@
 
 Add this to the repositories section in your ``pom.xml``:
 
-```groovy
+```maven
  <repository>
     <id>repsy</id>
     <name>PUT WHATEVER YOU WANT HERE</name>

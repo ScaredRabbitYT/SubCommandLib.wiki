@@ -18,3 +18,5 @@ and add this to the dependencies section in your ``pom.xml``:
    <version>{VERSION}</version>
  </dependency>
 ```
+
+Replace ``{VERSION}`` with the version you found on [Repsy](https://repsy.io/mvn/scaredrabbit/scaredsplugins/io/github/scaredsplugins/SubCommandLib/)

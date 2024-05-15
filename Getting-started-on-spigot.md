@@ -15,6 +15,6 @@ and add this to the dependencies section in your ``pom.xml``:
  <dependency>
    <groupId>io.github.scaredsplugins</groupId>
    <artifactId>SubCommandLib</artifactId>
-   <version>0.0.1</version>
+   <version>{VERSION}</version>
  </dependency>
 ```

@@ -41,7 +41,7 @@ You should put ``subcommandlib_version`` in your ``gradle.properties`` as:
 
 ```groovy
 
-subcommanlib_version = {VERSION}
+subcommandlib_version = {VERSION}
 
 ```
 Replace ``{VERSION}`` with the version you found on [Repsy](https://repsy.io/mvn/scaredrabbit/scaredsplugins/io/github/scaredsplugins/SubCommandLib/)

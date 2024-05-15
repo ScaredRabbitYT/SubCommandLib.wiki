@@ -1,4 +1,4 @@
-##Maven
+## Maven
 
 Add this to the repositories section in your ``pom.xml``:
 
@@ -21,7 +21,7 @@ and add this to the dependencies section in your ``pom.xml``:
 
 Replace ``{VERSION}`` with the version you found on [Repsy](https://repsy.io/mvn/scaredrabbit/scaredsplugins/io/github/scaredsplugins/SubCommandLib/)
 
-##Gradle
+## Gradle
 
 Add this to the top repositories section in your ``build.gradle``: 
 

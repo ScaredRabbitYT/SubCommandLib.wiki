@@ -2,7 +2,7 @@
 
 Add this to the repositories section in your ``pom.xml``:
 
-```groovy
+```xml
  <repository>
     <id>repsy</id>
     <name>PUT WHATEVER YOU WANT HERE</name>
@@ -11,7 +11,7 @@ Add this to the repositories section in your ``pom.xml``:
 ```
 
 and add this to the dependencies section in your ``pom.xml``:
-```groovy
+```xml
  <dependency>
    <groupId>io.github.scaredsplugins</groupId>
    <artifactId>SubCommandLib</artifactId>

@@ -10,7 +10,7 @@ Add this to the repositories section in your ``pom.xml``:
  </repository>
 ```
 
-and add this to the dependencies section in youur ``pom.xml``:
+and add this to the dependencies section in your ``pom.xml``:
 ```groovy
  <dependency>
    <groupId>io.github.scaredsplugins</groupId>

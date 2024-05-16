@@ -47,3 +47,7 @@ subcommandlib_version = {VERSION}
 Replace ``{VERSION}`` with the version you found on [Repsy](https://repsy.io/mvn/scaredrabbit/scaredsplugins/io/github/scaredsplugins/SubCommandLib/)
 
 **_Note that doing ${project.subcommandlib_version} after ``SubCommandLib:`` and all steps afterwards are not neccessary as you can also put the version direct after ``SubCommandLib:``_**
+
+## Now further
+
+See [Adding subcommands](https://github.com/ScaredRabbitYT/SubCommandLib/wiki/Adding-Subcommands) to add subcommands

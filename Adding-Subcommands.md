@@ -1,5 +1,3 @@
-# Adding Sub Commands
-
 ## Class extending SubCommand
 
 First, we need a class that extends ``SubCommand`` from ``io.github.scaredsplugins.subcommandlib.api.command.SubCommand``

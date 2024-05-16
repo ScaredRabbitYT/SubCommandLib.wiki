@@ -90,8 +90,9 @@ commands:
     description: Test command
 ```
 
-Where scltest should be the name of the main command.
+Where "scltest" should be the name of the main command.
 The description is self-explanatory.
 Now you can add for example aliases to your main command.
 
+### Repeat those 4 steps for more subcommands.
 

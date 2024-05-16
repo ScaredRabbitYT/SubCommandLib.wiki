@@ -37,11 +37,11 @@ public class TestCommand extends SubCommand {
 }
 ```
 
-The ``getName()`` method should be self explanatory
-The ``getDescription()`` method should be self explanatory
-The ``getSyntax()`` method is what you get sent in chat when entering the command wrong or when doing /help
-The ``perform()`` method is what will be executed when the subcommand is run
-If you have no arguments for the subcommand, then put ``return null`` instead of ``return List.of();`` in the ``getSubCommandArguments()`` method.
+- The ``getName()`` method should be self explanatory
+- The ``getDescription()`` method should be self explanatory
+- The ``getSyntax()`` method is what you get sent in chat when entering the command wrong or when doing /help
+- The ``perform()`` method is what will be executed when the subcommand is run
+- If you have no arguments for the subcommand, then put ``return null`` instead of ``return List.of();`` in the ``getSubCommandArguments()`` method.
 
 ## Command Manager
 
